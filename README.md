@@ -7,7 +7,6 @@ SecureCheck is a browser-based password strength analyzer that helps users creat
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 ## 🚀 Live Demo
 
@@ -93,5 +92,11 @@ Completed – Version 2.0
 ## 📂 GitHub Repository
 
 🔗 **[View Source Code](https://github.com/poojavishwanath362-cyber/Secure-Check-Password-Strength-Analyzer)**
+
+## © Copyright
+
+© 2026 Vishwanath Pooja. All rights reserved.
+
+This project is presented for educational and portfolio purposes. No permission is granted to reproduce, distribute, or modify this project's code without prior written consent, except where permitted by applicable law.
 
 If you find this project useful, feel free to explore and share your feedback!
