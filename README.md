@@ -7,9 +7,9 @@ A modern, responsive password strength analyzer and secure password generator.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-## 🌐 Live Demo
+## 🚀 Live Demo
 
-https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/
+👉 **https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/**
 
 ## 📸 Screenshot
 
