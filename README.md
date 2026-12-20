@@ -89,3 +89,4 @@ Completed – Version 2.0
 This project is presented for educational and portfolio purposes. No permission is granted to reproduce, distribute, or modify this project's code without prior written consent, except where permitted by applicable law.
 
 If you find this project useful, feel free to explore and share your feedback!
+⭐ Thank you for visiting SecureCheck!
