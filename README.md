@@ -3,7 +3,12 @@
 A modern, responsive password strength analyzer and secure password generator.
 
 ## 🌐 Live Demo
+
 https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/
+
+## 📸 Screenshot
+
+![SecureCheck Screenshot](screenshot.png)
 
 ## 🌐 Project Overview
 
