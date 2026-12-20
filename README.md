@@ -42,17 +42,6 @@ It evaluates password characteristics, provides instant visual feedback and gene
 - JavaScript
 - Web Crypto API
 
-## 📸 Screenshots
-
-Add your project screenshots here.
-
-Suggested screenshots:
-1. Home page.
-2. Password strength analysis.
-3. Generated password.
-4. Dark mode.
-5. Security tips section.
-
 ## 🚀 How to Run
 
 1. Clone this repository:
