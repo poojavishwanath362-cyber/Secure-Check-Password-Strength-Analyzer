@@ -75,4 +75,12 @@ Completed – Version 2.0
 
 ---
 
+## 🌐 Live Demo
+
+🔗 **[View Live Demo](https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/)**
+
+## 📂 GitHub Repository
+
+🔗 **[View Source Code](https://github.com/poojavishwanath362-cyber/Secure-Check-Password-Strength-Analyzer)**
+
 If you find this project useful, feel free to explore and share your feedback!
