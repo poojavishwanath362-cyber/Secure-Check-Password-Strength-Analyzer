@@ -13,7 +13,7 @@ SecureCheck is a browser-based password strength analyzer that helps users creat
 
 👉 **https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/**
 
-## Project Screenshot
+## 📸 Project Screenshot
 
 ![SecureCheck Password Strength Analyzer](screenshot.png)
 
