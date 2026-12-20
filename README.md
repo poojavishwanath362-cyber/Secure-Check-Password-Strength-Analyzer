@@ -11,7 +11,7 @@ SecureCheck is a browser-based password strength analyzer that helps users creat
 
 ## 🚀 Live Demo
 
-👉 **https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/**
+👉 [Open SecureCheck Live Demo](https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/)
 
 ## 📸 Project Screenshot
 
