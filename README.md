@@ -1,6 +1,8 @@
 # 🔐 SecureCheck – Password Strength Analyzer
 
-A modern, responsive password strength analyzer and secure password generator.
+Your Digital Safety, Simplified
+
+SecureCheck is a browser-based password strength analyzer that helps users create stronger and safer passwords. It checks password strength, provides helpful security tips, and generates strong random passwords.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
