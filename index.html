@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21164f">
+  <title>SecureCheck | Password Strength Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar page-shell">
+    <a class="brand" href="#home" aria-label="SecureCheck home">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span>Secure<span>Check</span></span>
+    </a>
+    <nav class="nav-actions" aria-label="Main navigation">
+      <a href="#tips">Security tips</a>
+      <a href="#about">About</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <span id="themeIcon" aria-hidden="true">☼</span><span id="themeText">Light mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="home" class="page-shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DIGITAL SAFETY, SIMPLIFIED</div>
+      <h1>Make your password<br><span>stronger than ever.</span></h1>
+      <p class="hero-copy">Check your password strength and get simple tips to build a safer password.</p>
+    </section>
+
+    <section class="analyzer-card" aria-labelledby="analyzer-title">
+      <div class="card-heading">
+        <div>
+          <p class="section-kicker">PASSWORD CHECKER</p>
+          <h2 id="analyzer-title">Test your password</h2>
+        </div>
+        <div class="shield-icon" aria-hidden="true">✓</div>
+      </div>
+
+      <label class="field-label" for="password">Enter a password</label>
+      <div class="password-field">
+        <input id="password" type="password" placeholder="Type a password to check…" autocomplete="off" spellcheck="false" aria-describedby="privacy-note">
+        <button class="text-button" id="togglePassword" type="button" aria-label="Show password">Show</button>
+      </div>
+      <p class="privacy-note" id="privacy-note"><span aria-hidden="true">ⓘ</span> Your password is checked in this browser and is not sent to a server.</p>
+
+      <div class="strength-block" aria-live="polite">
+        <div class="strength-topline">
+          <span class="field-label">Password strength</span>
+          <strong id="strengthLabel" class="strength-label">Not checked</strong>
+        </div>
+        <div class="strength-track" role="progressbar" aria-label="Password strength" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="strengthProgress">
+          <div class="strength-fill" id="strengthFill"></div>
+        </div>
+        <p class="strength-hint" id="strengthHint">Start typing to see your strength results.</p>
+      </div>
+
+      <div class="requirements">
+        <div class="requirements-heading">
+          <h3>Password checklist</h3>
+          <span id="requirementsCount">0 of 5 complete</span>
+        </div>
+        <ul class="check-list">
+          <li id="rule-length"><span class="check-icon">✓</span><span>At least 12 characters</span></li>
+          <li id="rule-upper"><span class="check-icon">✓</span><span>One uppercase letter (A–Z)</span></li>
+          <li id="rule-lower"><span class="check-icon">✓</span><span>One lowercase letter (a–z)</span></li>
+          <li id="rule-number"><span class="check-icon">✓</span><span>One number (0–9)</span></li>
+          <li id="rule-symbol"><span class="check-icon">✓</span><span>One special character (!@#$…)</span></li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <button class="button button-primary" id="generateButton" type="button"><span aria-hidden="true">✦</span> Generate strong password</button>
+        <button class="button button-secondary" id="clearButton" type="button">Clear</button>
+      </div>
+
+      <div class="generated-result" id="generatedResult" hidden>
+        <div class="generated-copy">
+          <span class="result-caption">GENERATED PASSWORD</span>
+          <output id="generatedPassword"></output>
+        </div>
+        <button class="copy-button" id="copyButton" type="button">Copy</button>
+      </div>
+      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="tips-section" id="tips">
+      <div class="section-intro">
+        <p class="section-kicker">BUILD BETTER HABITS</p>
+        <h2>Small steps. Stronger security.</h2>
+        <p>Simple habits can make a meaningful difference to your online safety.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="info-icon icon-purple" aria-hidden="true">✧</div>
+          <h3>Go for length</h3>
+          <p>Longer passwords or passphrases are generally harder to guess. Aim for 12–16 characters or more.</p>
+          <button class="tip-more" type="button" aria-expanded="false" aria-controls="tip-length">Read tip <span aria-hidden="true">＋</span></button>
+          <p class="tip-extra" id="tip-length" hidden>Consider a memorable passphrase made from several unrelated words. Avoid familiar quotes or personal details.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon icon-teal" aria-hidden="true">⌁</div>
+          <h3>Keep it unique</h3>
+          <p>Use a different password for every account. A password manager can help you keep track.</p>
+          <button class="tip-more" type="button" aria-expanded="false" aria-controls="tip-unique">Read tip <span aria-hidden="true">＋</span></button>
+          <p class="tip-extra" id="tip-unique" hidden>If one account is compromised, unique passwords help prevent that password from being reused to access other accounts.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon icon-pink" aria-hidden="true">◎</div>
+          <h3>Avoid the obvious</h3>
+          <p>Skip names, birthdays, common phrases, and predictable sequences.</p>
+          <button class="tip-more" type="button" aria-expanded="false" aria-controls="tip-obvious">Read tip <span aria-hidden="true">＋</span></button>
+          <p class="tip-extra" id="tip-obvious" hidden>Do not use personal information that others could learn from social media or public profiles.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-mark" aria-hidden="true">◆</div>
+      <div>
+        <p class="section-kicker">ABOUT THE PROJECT</p>
+        <h2>Meet SecureCheck</h2>
+        <p>SecureCheck is a browser-based learning project that demonstrates password-strength feedback, helpful security guidance, and random password generation. It uses HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="about-note"><span class="privacy-dot"></span> Password checks happen locally in this browser.</div>
+    </section>
+  </main>
+
+  <footer class="footer page-shell">
+    <span>© 2026 SecureCheck</span>
+    <span>Built with HTML · CSS · JavaScript</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
