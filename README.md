@@ -1,6 +1,9 @@
 # 🔐 SecureCheck – Password Strength Analyzer
 
-A modern, responsive web application that helps users understand password strength and generate random strong passwords.
+A modern, responsive password strength analyzer and secure password generator.
+
+## 🌐 Live Demo
+https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/
 
 ## 🌐 Project Overview
 
@@ -74,10 +77,6 @@ B.Tech – Electronics and Communication Engineering
 Completed – Version 2.0
 
 ---
-
-## 🌐 Live Demo
-
-🔗 **[View Live Demo](https://poojavishwanath362-cyber.github.io/Secure-Check-Password-Strength-Analyzer/)**
 
 ## 📂 GitHub Repository
 
